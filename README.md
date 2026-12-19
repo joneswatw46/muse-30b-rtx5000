@@ -7,6 +7,8 @@ entries. It checkpoints the prompt at the end of every turn.
 
 ## Measured performance on one RTX PRO 5000 72 GB
 
+[![Single profile, cold coding medians by turn. Prefill 2,849 and 4,350 tokens/s, decode 192.54 and 210.95 tokens/s, TTFT 100.02 and 126.03 ms.](performance.svg)](BENCHMARKS.md#cold-two-turn-coding-comparison)
+
 | Workload | Observed result |
 | --- | --- |
 | Pair, one two-turn coding task at a time, high | 14.04 s median including grading, 204.43 / 205.45 tokens/s median decode by turn |

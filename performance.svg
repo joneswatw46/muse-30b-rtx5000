@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Muse Glimmer 1.5 30B · Two-turn coding benchmark</title>
+  <desc id="desc">Median of three cold runs on one RTX PRO 5000 72 GB. Turn one and two prefill rates were 2849 and 4350 tokens per second, decode rates were 192.54 and 210.95 tokens per second, and time to first token was 100.02 and 126.03 milliseconds.</desc>
+  <rect width="960" height="400" rx="18" fill="#0c1929"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6faff">
+    <text x="36" y="49" font-size="29" font-weight="700">Muse Glimmer 1.5 30B</text>
+    <text x="924" y="47" text-anchor="end" font-size="19" fill="#c6d6e9">1 × RTX PRO 5000 · 72 GB</text>
+    <text x="36" y="82" font-size="18" fill="#c6d6e9">Two-turn coding · Single request · 32K context · Cold cache · Median of 3 runs</text>
+    <path d="M36 106H924 M36 335H924" stroke="#35465a"/>
+    <g font-size="21" font-weight="700">
+      <text x="225" y="145">Prefill ↑</text>
+      <text x="478" y="145">Decode ↑</text>
+      <text x="731" y="145">TTFT ↓</text>
+    </g>
+    <g font-size="16" fill="#b2c7de">
+      <text x="225" y="168">Input tokens/s</text>
+      <text x="478" y="168">Output tokens/s</text>
+      <text x="731" y="168">Time to first token (ms)</text>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="36" y="211" fill="#8bbcff">Turn 1</text>
+      <text x="36" y="285" fill="#56e7c4">Turn 2</text>
+    </g>
+    <g font-size="16" fill="#c6d6e9">
+      <text x="36" y="235">267 input tokens</text>
+      <text x="36" y="309">522–538 input tokens</text>
+    </g>
+    <g font-size="31" font-weight="700">
+      <text x="225" y="219">2,849</text>
+      <text x="478" y="219">192.54</text>
+      <text x="731" y="219">100.02</text>
+      <text x="225" y="293">4,350</text>
+      <text x="478" y="293">210.95</text>
+      <text x="731" y="293">126.03</text>
+    </g>
+    <g stroke-width="8" stroke-linecap="round" fill="none">
+      <path stroke="#293b50" d="M229 234h184 M482 234h184 M735 234h184 M229 308h184 M482 308h184 M735 308h184"/>
+      <path stroke="#8bbcff" d="M229 234h120.5 M482 234h167.9 M735 234h146"/>
+      <path stroke="#56e7c4" d="M229 308h184 M482 308h184 M735 308h184"/>
+    </g>
+    <text x="36" y="374" font-size="17" fill="#c6d6e9">NVFP4 weights · BF16 KV · DFlash-2 (15 draft tokens) · xhigh</text>
+    <text x="924" y="374" text-anchor="end" font-size="16" fill="#b2c7de">Compare bars within each column</text>
+  </g>
+</svg>

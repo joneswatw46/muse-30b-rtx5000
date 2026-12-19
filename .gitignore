@@ -2,6 +2,7 @@
 !.gitignore
 !README.md
 !BENCHMARKS.md
+!performance.svg
 !requests.csv
 !tasks.csv
 !serve-muse.sh
