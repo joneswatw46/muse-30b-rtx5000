@@ -5,6 +5,19 @@ A Linux inference recipe for the 72 GB Blackwell card (SM120). The default
 across all 52 layers, DFlash-2 with 15 draft tokens and two prefix cache
 entries. It checkpoints the prompt at the end of every turn.
 
+## Measured performance on one RTX PRO 5000 72 GB
+
+| Workload | Observed result |
+| --- | --- |
+| Pair, one two-turn coding task at a time, high | 14.04 s median including grading, 204.43 / 205.45 tokens/s median decode by turn |
+| Pair, two simultaneous MySQL tasks per round | 6/6 submitted, 5/6 perfect, 80.04% of prompt tokens cached, 36,044 MiB peak |
+| Single, BF16 KV, cold coding runs | 54.47 s without DFlash vs 17.93 s with 15 draft tokens (medians) |
+| Million, varied order records, 1,047,552 input tokens | 856.64–856.65 s to first token, 44,678 MiB peak, 2/2 exact retrievals |
+
+Repetitive filler failed both million-token trials. See the
+[benchmark tables and methodology](BENCHMARKS.md) for cache conditions,
+sample sizes, unsuccessful runs and per-request data.
+
 ## Start with prepared artifacts
 
 Run from the repository root on an idle GPU. For a fresh setup, follow the

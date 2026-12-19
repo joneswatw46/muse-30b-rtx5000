@@ -1,6 +1,9 @@
 *
 !.gitignore
 !README.md
+!BENCHMARKS.md
+!requests.csv
+!tasks.csv
 !serve-muse.sh
 !build-sm120.sh
 !export.sh
