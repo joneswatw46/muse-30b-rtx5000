@@ -3,6 +3,7 @@
 !README.md
 !BENCHMARKS.md
 !performance.svg
+!context-scaling.svg
 !requests.csv
 !tasks.csv
 !serve-muse.sh

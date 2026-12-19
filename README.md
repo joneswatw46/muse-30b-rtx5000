@@ -9,6 +9,13 @@ entries. It checkpoints the prompt at the end of every turn.
 
 [![Single profile, cold coding medians by turn. Prefill 2,849 and 4,350 tokens/s, decode 192.54 and 210.95 tokens/s, TTFT 100.02 and 126.03 ms.](performance.svg)](BENCHMARKS.md#cold-two-turn-coding-comparison)
 
+[![Single-stream repetitive-text retrieval from 32K to nearly 1M. Prefill fell from about 6,300 to 1,230 tokens/s and time to first token rose from about 5 to 853 seconds. Only 32K passed.](context-scaling.svg)](BENCHMARKS.md#long-context-retrieval)
+
+The second chart uses long prompts at concurrency one with DFlash enabled.
+Each budget includes 1,024 output positions. The largest input was 1,047,536
+tokens. The separate full-window `million` profile below disables DFlash.
+See [individual measurements](requests.csv) under `bfprobe`, `bfmid` and `bflong`.
+
 | Workload | Observed result |
 | --- | --- |
 | Pair, one two-turn coding task at a time, high | 14.04 s median including grading, 204.43 / 205.45 tokens/s median decode by turn |
